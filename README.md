@@ -28,6 +28,7 @@ Turn complex food labels into understandable nutritional insights, discover pack
 ## Overview
 
 Nutrition labels often contain dense tables, unfamiliar terms and quantities that are difficult to compare. NutriScanner is a web application designed to bridge that gap through computer vision, AI-assisted label extraction and transparent, rule-based nutrition analysis.
+Website Link: https://nutriscanner-sigma.vercel.app/
 
 The project combines two complementary experiences:
 
